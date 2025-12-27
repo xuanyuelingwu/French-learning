@@ -43,74 +43,78 @@
 }
 
 :root {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-600);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --radius: 0.65rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.235 0.015 65);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.235 0.015 65);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.235 0.015 65);
-  --secondary: oklch(0.98 0.001 286.375);
-  --secondary-foreground: oklch(0.4 0.015 65);
-  --muted: oklch(0.967 0.001 286.375);
-  --muted-foreground: oklch(0.552 0.016 285.938);
-  --accent: oklch(0.967 0.001 286.375);
-  --accent-foreground: oklch(0.141 0.005 285.823);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(0.92 0.004 286.32);
-  --input: oklch(0.92 0.004 286.32);
-  --ring: oklch(0.623 0.214 259.815);
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.235 0.015 65);
-  --sidebar-accent: oklch(0.967 0.001 286.375);
-  --sidebar-accent-foreground: oklch(0.141 0.005 285.823);
-  --sidebar-border: oklch(0.92 0.004 286.32);
-  --sidebar-ring: oklch(0.623 0.214 259.815);
+  /* 优雅的法式配色方案 - 浅色主题 */
+  --radius: 0.75rem;
+  --background: oklch(98% 0.01 240);
+  --foreground: oklch(20% 0.02 240);
+  --card: oklch(100% 0 0);
+  --card-foreground: oklch(20% 0.02 240);
+  --popover: oklch(100% 0 0);
+  --popover-foreground: oklch(20% 0.02 240);
+  /* 优雅的深蓝紫色作为主色调 */
+  --primary: oklch(45% 0.15 270);
+  --primary-foreground: oklch(98% 0.01 270);
+  /* 柔和的金色作为强调色 */
+  --secondary: oklch(85% 0.08 85);
+  --secondary-foreground: oklch(30% 0.02 85);
+  --muted: oklch(95% 0.01 240);
+  --muted-foreground: oklch(50% 0.02 240);
+  --accent: oklch(92% 0.05 270);
+  --accent-foreground: oklch(30% 0.08 270);
+  --destructive: oklch(55% 0.18 25);
+  --destructive-foreground: oklch(98% 0.01 25);
+  --border: oklch(88% 0.02 240);
+  --input: oklch(88% 0.02 240);
+  --ring: oklch(45% 0.15 270);
+  --sidebar: oklch(100% 0 0);
+  --sidebar-foreground: oklch(20% 0.02 240);
+  --sidebar-primary: oklch(45% 0.15 270);
+  --sidebar-primary-foreground: oklch(98% 0.01 270);
+  --sidebar-accent: oklch(95% 0.01 240);
+  --sidebar-accent-foreground: oklch(30% 0.08 270);
+  --sidebar-border: oklch(88% 0.02 240);
+  --sidebar-ring: oklch(45% 0.15 270);
+  --chart-1: oklch(65% 0.15 270);
+  --chart-2: oklch(75% 0.12 290);
+  --chart-3: oklch(70% 0.10 250);
+  --chart-4: oklch(60% 0.08 85);
+  --chart-5: oklch(55% 0.12 310);
 }
 
 .dark {
-  --primary: var(--color-blue-700);
-  --primary-foreground: var(--color-blue-50);
-  --sidebar-primary: var(--color-blue-500);
-  --sidebar-primary-foreground: var(--color-blue-50);
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.85 0.005 65);
-  --card: oklch(0.21 0.006 285.885);
-  --card-foreground: oklch(0.85 0.005 65);
-  --popover: oklch(0.21 0.006 285.885);
-  --popover-foreground: oklch(0.85 0.005 65);
-  --secondary: oklch(0.24 0.006 286.033);
-  --secondary-foreground: oklch(0.7 0.005 65);
-  --muted: oklch(0.274 0.006 286.033);
-  --muted-foreground: oklch(0.705 0.015 286.067);
-  --accent: oklch(0.274 0.006 286.033);
-  --accent-foreground:  oklch(0.92 0.005 65);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.985 0 0);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.488 0.243 264.376);
-  --chart-1: var(--color-blue-300);
-  --chart-2: var(--color-blue-500);
-  --chart-3: var(--color-blue-600);
-  --chart-4: var(--color-blue-700);
-  --chart-5: var(--color-blue-800);
-  --sidebar: oklch(0.21 0.006 285.885);
-  --sidebar-foreground: oklch(0.85 0.005 65);
-  --sidebar-accent: oklch(0.274 0.006 286.033);
-  --sidebar-accent-foreground:  oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.488 0.243 264.376);
+  /* 深色主题 - 优雅的深色调 */
+  --background: oklch(18% 0.02 240);
+  --foreground: oklch(95% 0.01 240);
+  --card: oklch(22% 0.02 240);
+  --card-foreground: oklch(95% 0.01 240);
+  --popover: oklch(22% 0.02 240);
+  --popover-foreground: oklch(95% 0.01 240);
+  --primary: oklch(65% 0.15 270);
+  --primary-foreground: oklch(15% 0.02 270);
+  --secondary: oklch(30% 0.05 85);
+  --secondary-foreground: oklch(95% 0.01 85);
+  --muted: oklch(25% 0.02 240);
+  --muted-foreground: oklch(65% 0.02 240);
+  --accent: oklch(28% 0.08 270);
+  --accent-foreground: oklch(95% 0.05 270);
+  --destructive: oklch(60% 0.18 25);
+  --destructive-foreground: oklch(98% 0.01 25);
+  --border: oklch(30% 0.02 240);
+  --input: oklch(30% 0.02 240);
+  --ring: oklch(65% 0.15 270);
+  --sidebar: oklch(22% 0.02 240);
+  --sidebar-foreground: oklch(95% 0.01 240);
+  --sidebar-primary: oklch(65% 0.15 270);
+  --sidebar-primary-foreground: oklch(15% 0.02 270);
+  --sidebar-accent: oklch(28% 0.08 270);
+  --sidebar-accent-foreground: oklch(95% 0.05 270);
+  --sidebar-border: oklch(30% 0.02 240);
+  --sidebar-ring: oklch(65% 0.15 270);
+  --chart-1: oklch(65% 0.15 270);
+  --chart-2: oklch(75% 0.12 290);
+  --chart-3: oklch(70% 0.10 250);
+  --chart-4: oklch(60% 0.08 85);
+  --chart-5: oklch(55% 0.12 310);
 }
 
 @layer base {
@@ -119,6 +123,44 @@
   }
   body {
     @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  /* 优雅的排版 */
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+  
+  /* 法语文本特殊样式 */
+  .french-text {
+    font-style: italic;
+    font-size: 1.05em;
+    letter-spacing: 0.01em;
+  }
+  
+  /* 音标样式 */
+  .phonetic {
+    @apply text-muted-foreground;
+    font-family: "Lucida Sans Unicode", "Arial Unicode MS", sans-serif;
+  }
+  
+  /* 自定义滚动条 */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-muted;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/30 rounded-lg;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/50;
   }
   button:not(:disabled),
   [role="button"]:not([aria-disabled="true"]),
