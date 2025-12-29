@@ -15,6 +15,13 @@
       "when": 1766844175740,
       "tag": "0001_stormy_hellion",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1766851392750,
+      "tag": "0002_remarkable_random",
+      "breakpoints": true
     }
   ]
 }

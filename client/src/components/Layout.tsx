@@ -40,6 +40,7 @@ export default function Layout({ children }: LayoutProps) {
   const navItems = [
     { path: "/", label: "首页", icon: BookOpen },
     { path: "/vocabulary", label: "词汇库", icon: BookText },
+    { path: "/part-of-speech", label: "词性分类", icon: BookText },
     { path: "/grammar", label: "语法", icon: Languages },
     { path: "/verbs", label: "动词变位", icon: FileText },
     { path: "/texts", label: "课文", icon: FileText },

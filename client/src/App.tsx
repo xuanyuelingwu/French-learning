@@ -11,12 +11,14 @@ import Verbs from "./pages/Verbs";
 import Texts from "./pages/Texts";
 import Progress from "./pages/Progress";
 import Favorites from "./pages/Favorites";
+import PartOfSpeech from "./pages/PartOfSpeech";
 
 function Router() {
   return (
     <Switch>
       <Route path={"/"} component={Home} />
       <Route path={"/vocabulary"} component={Vocabulary} />
+      <Route path={"/part-of-speech"} component={PartOfSpeech} />
       <Route path={"/grammar"} component={Grammar} />
       <Route path={"/verbs"} component={Verbs} />
       <Route path={"/texts"} component={Texts} />

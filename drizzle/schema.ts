@@ -29,7 +29,8 @@ export const vocabulary = mysqlTable("vocabulary", {
   partOfSpeech: varchar("partOfSpeech", { length: 50 }), // 词性: n.m., n.f., v.t., adj., adv., etc.
   chinese: text("chinese").notNull(), // 中文释义
   phonetic: varchar("phonetic", { length: 100 }), // 音标
-  example: text("example"), // 例句
+  exampleFr: text("exampleFr"), // 法语例句
+  exampleZh: text("exampleZh"), // 中文例句翻译
   createdAt: timestamp("createdAt").defaultNow().notNull(),
 }, (table) => ({
   unitIdx: index("unit_idx").on(table.unit),

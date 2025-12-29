@@ -214,9 +214,16 @@ export default function Vocabulary() {
                                 <div className="text-sm text-foreground">
                                   {vocab.chinese}
                                 </div>
-                                {vocab.example && (
-                                  <div className="mt-2 text-sm text-muted-foreground italic">
-                                    {vocab.example}
+                                {vocab.exampleFr && (
+                                  <div className="mt-2 pt-2 border-t border-border/50">
+                                    <div className="text-sm french-text text-muted-foreground italic">
+                                      {vocab.exampleFr}
+                                    </div>
+                                    {vocab.exampleZh && (
+                                      <div className="text-xs text-muted-foreground mt-1">
+                                        {vocab.exampleZh}
+                                      </div>
+                                    )}
                                   </div>
                                 )}
                               </div>
